@@ -24,6 +24,11 @@ class LoginActivity : AppCompatActivity() {
             finish()
         }
 
+        binding.tvForgotPassword.setOnClickListener {
+            val intent = Intent(this, ForgotPasswordActivity::class.java)
+            startActivity(intent)
+        }
+
         binding.loginButton.setOnClickListener {
             val email = binding.emailField.text.toString().trim()
             val password = binding.passwordField.text.toString().trim()

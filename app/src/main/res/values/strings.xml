@@ -32,4 +32,51 @@
     <string name="register">Daftar</string>
     <string name="already_have_account">Apakah sudah punya akun? </string>
     <string name="sign_in">Login</string>
+
+    <!-- Validasi Register -->
+    <string name="validasi_nama_kosong_judul">Nama Wajib Diisi</string>
+    <string name="validasi_nama_kosong_pesan">Silakan masukkan nama lengkap Anda.</string>
+    <string name="validasi_phone_kosong_judul">No. Whatsapp Wajib Diisi</string>
+    <string name="validasi_phone_kosong_pesan">Silakan masukkan nomor Whatsapp Anda.</string>
+    <string name="validasi_password_mismatch_judul">Password Tidak Cocok</string>
+    <string name="validasi_password_mismatch_pesan">Password dan konfirmasi password tidak sama.</string>
+    <string name="validasi_password_pendek_judul">Password Terlalu Pendek</string>
+    <string name="validasi_password_pendek_pesan">Password minimal 6 karakter.</string>
+
+    <!-- Forgot Password Page -->
+    <string name="forgot_password_title">Lupa Password</string>
+    <string name="forgot_password_subtitle">Masukkan email Anda untuk reset password</string>
+    <string name="send_reset_link">Kirim Link Reset</string>
+    <string name="back_to_login">Kembali ke Login</string>
+    <string name="forgot_success_judul">Link Terkirim</string>
+    <string name="forgot_success_pesan">Link reset password telah dikirim ke email Anda. Silakan cek kotak masuk atau folder spam.</string>
+
+    <!-- Dashboard / Main -->
+    <string name="dashboard_greeting">Halo, Pengguna!</string>
+    <string name="menu_today">Menu Hari Ini</string>
+    <string name="promo">Promo</string>
+    <string name="logout">Logout</string>
+    <string name="logout_confirm_judul">Konfirmasi Logout</string>
+    <string name="logout_confirm_pesan">Apakah Anda yakin ingin keluar?</string>
+    <string name="tombol_ya">Ya</string>
+    <string name="tombol_batal">Batal</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_orders">Pesanan</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Home Fragment -->
+    <string name="welcome_message">Selamat datang di Aplikasi Katering</string>
+
+    <!-- Orders Fragment -->
+    <string name="no_orders">Belum ada pesanan</string>
+    <string name="orders_title">Pesanan Saya</string>
+
+    <!-- Profile Fragment -->
+    <string name="profile_title">Profil Saya</string>
+    <string name="profile_name">Nama</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_dummy_name">Pengguna</string>
+    <string name="profile_dummy_email">user@example.com</string>
 </resources>
