@@ -1,82 +1,207 @@
 <resources>
-    <string name="app_name">layout</string>
+    <string name="app_name">CaterLink</string>
+    <string name="app_tagline">Solusi profesional manajemen katering</string>
 
-    <!-- Login Page -->
-    <string name="welcome_back">Selamat Datang</string>
-    <string name="sign_in_to_continue">Login terlebih dulu</string>
-    <string name="email">Email</string>
-    <string name="password">Password</string>
-    <string name="forgot_password">Lupa Password?</string>
-    <string name="login">Login</string>
-    <string name="or_continue_with">Or continue with</string>
-    <string name="google">Google</string>
-    <string name="facebook">Facebook</string>
-    <string name="dont_have_account">Belum punya akun? </string>
-    <string name="sign_up">Daftar</string>
-
-    <!-- Validasi Login -->
-    <string name="validasi_email_kosong_judul">Email Wajib Diisi</string>
-    <string name="validasi_email_kosong_pesan">Silakan masukkan alamat email Anda.</string>
-    <string name="validasi_email_format_judul">Format Email Tidak Valid</string>
-    <string name="validasi_email_format_pesan">Masukkan format email yang benar.\nContoh: nama@email.com</string>
-    <string name="validasi_password_kosong_judul">Password Wajib Diisi</string>
-    <string name="validasi_password_kosong_pesan">Silakan masukkan password Anda.</string>
+    <!-- Common -->
     <string name="tombol_ok">OK</string>
-
-    <!-- Register Page -->
-    <string name="create_account">Daftar Baru</string>
-    <string name="sign_up_to_get_started">Daftar sebagai pengguna baru</string>
-    <string name="full_name">Nama Lengkap</string>
-    <string name="phone_number">No. Whatsapp</string>
-    <string name="confirm_password">Konfirmasi Password</string>
-    <string name="register">Daftar</string>
-    <string name="already_have_account">Apakah sudah punya akun? </string>
-    <string name="sign_in">Login</string>
-
-    <!-- Validasi Register -->
-    <string name="validasi_nama_kosong_judul">Nama Wajib Diisi</string>
-    <string name="validasi_nama_kosong_pesan">Silakan masukkan nama lengkap Anda.</string>
-    <string name="validasi_phone_kosong_judul">No. Whatsapp Wajib Diisi</string>
-    <string name="validasi_phone_kosong_pesan">Silakan masukkan nomor Whatsapp Anda.</string>
-    <string name="validasi_password_mismatch_judul">Password Tidak Cocok</string>
-    <string name="validasi_password_mismatch_pesan">Password dan konfirmasi password tidak sama.</string>
-    <string name="validasi_password_pendek_judul">Password Terlalu Pendek</string>
-    <string name="validasi_password_pendek_pesan">Password minimal 6 karakter.</string>
-
-    <!-- Forgot Password Page -->
-    <string name="forgot_password_title">Lupa Password</string>
-    <string name="forgot_password_subtitle">Masukkan email Anda untuk reset password</string>
-    <string name="send_reset_link">Kirim Link Reset</string>
-    <string name="back_to_login">Kembali ke Login</string>
-    <string name="forgot_success_judul">Link Terkirim</string>
-    <string name="forgot_success_pesan">Link reset password telah dikirim ke email Anda. Silakan cek kotak masuk atau folder spam.</string>
-
-    <!-- Dashboard / Main -->
-    <string name="dashboard_greeting">Halo, Pengguna!</string>
-    <string name="menu_today">Menu Hari Ini</string>
-    <string name="promo">Promo</string>
-    <string name="logout">Logout</string>
-    <string name="logout_confirm_judul">Konfirmasi Logout</string>
-    <string name="logout_confirm_pesan">Apakah Anda yakin ingin keluar?</string>
     <string name="tombol_ya">Ya</string>
     <string name="tombol_batal">Batal</string>
+    <string name="tombol_hapus">Hapus</string>
+    <string name="kembali">Kembali</string>
+    <string name="rupiah_format">Rp %,d</string>
+    <string name="per_porsi">/ porsi</string>
 
-    <!-- Bottom Navigation -->
-    <string name="nav_home">Home</string>
-    <string name="nav_orders">Pesanan</string>
-    <string name="nav_profile">Profil</string>
+    <!-- Login -->
+    <string name="login_subtitle">Silakan masuk ke akun Anda</string>
+    <string name="email_atau_wa">Email atau WhatsApp</string>
+    <string name="hint_identitas">user@email.com / 0812…</string>
+    <string name="kata_sandi">Kata Sandi</string>
+    <string name="lupa_singkat">Lupa?</string>
+    <string name="masuk">Masuk</string>
+    <string name="atau">atau</string>
+    <string name="masuk_dengan_google">Masuk dengan Google</string>
+    <string name="belum_punya_akun">Belum punya akun? </string>
+    <string name="daftar_baru">Daftar Baru</string>
 
-    <!-- Home Fragment -->
-    <string name="welcome_message">Selamat datang di Aplikasi Katering</string>
+    <!-- Register -->
+    <string name="daftar_akun_baru">Daftar Akun Baru</string>
+    <string name="daftar_subtitle">Lengkapi data di bawah untuk memulai.</string>
+    <string name="nama_bisnis">Nama Bisnis</string>
+    <string name="hint_nama_bisnis">Contoh: Berkah Catering</string>
+    <string name="email">Email</string>
+    <string name="hint_email">nama@bisnis.com</string>
+    <string name="no_whatsapp">No. WhatsApp</string>
+    <string name="hint_no_whatsapp">0812xxxxxxx</string>
+    <string name="hint_min_8">Min. 8 karakter</string>
+    <string name="setuju_sk">Saya menyetujui Syarat &amp; Ketentuan serta Kebijakan Privasi CaterLink.</string>
+    <string name="sudah_punya_akun">Sudah punya akun? </string>
+    <string name="masuk_di_sini">Masuk di sini</string>
 
-    <!-- Orders Fragment -->
-    <string name="no_orders">Belum ada pesanan</string>
-    <string name="orders_title">Pesanan Saya</string>
+    <!-- Forgot password -->
+    <string name="lupa_kata_sandi">Lupa kata sandi?</string>
+    <string name="lupa_subtitle">Masukkan email atau nomor WhatsApp Anda untuk memulihkan akses akun.</string>
+    <string name="hint_identitas_lupa">user@email.com atau 0812…</string>
+    <string name="lanjutkan">Lanjutkan</string>
+    <string name="lupa_sukses_judul">Permintaan Terkirim</string>
+    <string name="lupa_sukses_pesan">Instruksi pemulihan akun telah dikirim. Silakan periksa email atau WhatsApp Anda.</string>
 
-    <!-- Profile Fragment -->
-    <string name="profile_title">Profil Saya</string>
-    <string name="profile_name">Nama</string>
-    <string name="profile_email">Email</string>
-    <string name="profile_dummy_name">Pengguna</string>
-    <string name="profile_dummy_email">user@example.com</string>
+    <!-- Validation -->
+    <string name="validasi_identitas_kosong">Masukkan email atau nomor WhatsApp.</string>
+    <string name="validasi_password_kosong">Masukkan kata sandi.</string>
+    <string name="validasi_login_gagal">Email/WhatsApp atau kata sandi salah.</string>
+    <string name="validasi_nama_bisnis_kosong">Nama bisnis wajib diisi.</string>
+    <string name="validasi_email_kosong">Email wajib diisi.</string>
+    <string name="validasi_email_format">Format email tidak valid.</string>
+    <string name="validasi_wa_kosong">Nomor WhatsApp wajib diisi.</string>
+    <string name="validasi_password_pendek">Kata sandi minimal 8 karakter.</string>
+    <string name="validasi_sk">Setujui Syarat &amp; Ketentuan terlebih dahulu.</string>
+    <string name="validasi_email_terdaftar">Email sudah terdaftar.</string>
+    <string name="register_sukses">Akun berhasil dibuat. Silakan masuk.</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_pesanan">Pesanan</string>
+    <string name="nav_dapur">Dapur</string>
+    <string name="nav_keuangan">Keuangan</string>
+
+    <!-- Pesanan -->
+    <string name="kotak_masuk_pesanan">Kotak Masuk Pesanan</string>
+    <string name="pesanan_subtitle">Efisiensi operasional katering hari ini</string>
+    <string name="filter_semua">Semua</string>
+    <string name="filter_perlu_diproses">Perlu Diproses</string>
+    <string name="filter_sedang_masak">Sedang Masak</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="aksi_konfirmasi">Konfirmasi</string>
+    <string name="aksi_mulai_masak">Mulai Masak</string>
+    <string name="aksi_kirim_pesanan">Kirim Pesanan</string>
+    <string name="aksi_selesai">Selesaikan</string>
+    <string name="aksi_selesai_label">Selesai</string>
+    <string name="pesanan_kosong">Belum ada pesanan untuk filter ini.</string>
+    <string name="waktu_pengiriman_format">Waktu Pengiriman: %s</string>
+    <string name="ringkasan_format">%1$dx %2$s</string>
+    <string name="harga_metode_format">%1$s (%2$s)</string>
+
+    <!-- Status labels -->
+    <string name="status_konfirmasi">Konfirmasi</string>
+    <string name="status_masak">Masak</string>
+    <string name="status_kirim">Kirim</string>
+    <string name="status_selesai">Selesai</string>
+    <string name="status_menunggu">MENUNGGU</string>
+    <string name="status_diproses">DIPROSES</string>
+    <string name="status_selesai_chip">SELESAI</string>
+    <string name="bayar_lunas">LUNAS</string>
+    <string name="bayar_belum">BELUM BAYAR</string>
+    <string name="belum_lunas">Belum Lunas</string>
+    <string name="lunas">Lunas</string>
+
+    <!-- Detail pesanan -->
+    <string name="detail_pesanan">Detail Pesanan</string>
+    <string name="status_pesanan">Status Pesanan</string>
+    <string name="data_pelanggan">Data Pelanggan</string>
+    <string name="metode_pembayaran">Metode Pembayaran</string>
+    <string name="detail_pesanan_item">Detail Pesanan</string>
+    <string name="catatan_khusus">Catatan Khusus:</string>
+    <string name="estimasi_kebutuhan_bahan">Estimasi Kebutuhan Bahan</string>
+    <string name="kalkulasi_bahan">Hitung Bahan</string>
+    <string name="pengiriman_waktu">Pengiriman &amp; Waktu</string>
+    <string name="tanggal_kirim">TANGGAL KIRIM</string>
+    <string name="jam_tiba">JAM TIBA</string>
+    <string name="alamat_lengkap">Alamat Lengkap</string>
+    <string name="update_status">Update Status</string>
+    <string name="nomor_pesanan">Nomor Pesanan</string>
+    <string name="nomor_pesanan_format">#%s</string>
+    <string name="generate_invoice">Generate Invoice</string>
+    <string name="invoice_berhasil">Invoice %s berhasil dibuat.</string>
+    <string name="invoice_sudah_ada">Invoice untuk pesanan ini sudah ada.</string>
+    <string name="porsi_format">%d Porsi</string>
+    <string name="update_status_sukses">Status diperbarui ke %s. Notifikasi WhatsApp dikirim ke pelanggan.</string>
+    <string name="pesanan_sudah_selesai">Pesanan sudah selesai.</string>
+
+    <!-- Dapur / Menu -->
+    <string name="dapur_title">Dapur</string>
+    <string name="dapur_subtitle">Kelola menu dan bahan baku Anda</string>
+    <string name="tambah_menu">Tambah Menu</string>
+    <string name="menu_kosong">Belum ada menu. Tekan tombol + untuk menambah.</string>
+    <string name="daftar_bahan_baku">Daftar Bahan Baku Utama</string>
+    <string name="edit">Edit</string>
+
+    <!-- Kalkulasi -->
+    <string name="kalkulasi_estimasi_biaya">Hitung Biaya</string>
+    <string name="jumlah_porsi">Jumlah Porsi</string>
+    <string name="wilayah_domisili">Wilayah Domisili</string>
+    <string name="sumber_harga">Harga berdasarkan data hargapangan.go.id</string>
+    <string name="rincian_bahan">Rincian Bahan</string>
+    <string name="total_estimasi_biaya">Total Estimasi Biaya</string>
+
+    <!-- Form menu -->
+    <string name="form_tambah_menu">Tambah Menu</string>
+    <string name="form_edit_menu">Edit Menu</string>
+    <string name="nama_menu">Nama Menu</string>
+    <string name="hint_nama_menu">Contoh: Nasi Liwet Komplit</string>
+    <string name="harga_rp">Harga (Rp)</string>
+    <string name="deskripsi_menu">Deskripsi Menu</string>
+    <string name="hint_deskripsi_menu">Jelaskan isi menu, bahan utama, dan porsi…</string>
+    <string name="detail_bahan_baku">Detail Bahan Baku (per Porsi)</string>
+    <string name="nama_bahan">Nama Bahan</string>
+    <string name="hint_nama_bahan">Contoh: Ayam</string>
+    <string name="jumlah">Jumlah</string>
+    <string name="satuan">Satuan</string>
+    <string name="tambah_bahan">Tambah Bahan</string>
+    <string name="simpan_menu">Simpan Menu</string>
+    <string name="menu_tersimpan">Menu berhasil disimpan.</string>
+    <string name="validasi_menu_nama">Nama menu wajib diisi.</string>
+    <string name="validasi_menu_harga">Harga menu harus lebih dari 0.</string>
+
+    <!-- Keuangan -->
+    <string name="laporan_keuangan">Laporan Keuangan</string>
+    <string name="keuangan_subtitle">Ringkasan performa bisnis Anda bulan ini.</string>
+    <string name="total_pendapatan">Total Pendapatan</string>
+    <string name="jumlah_pesanan">Jumlah Pesanan</string>
+    <string name="pesanan_selesai">Pesanan Selesai</string>
+    <string name="rata_rata_pesanan">Rata-rata / Pesanan</string>
+    <string name="menu_terpopuler">Menu Terpopuler</string>
+    <string name="bulan_ini">Bulan Ini</string>
+    <string name="terjual_format">%d porsi terjual</string>
+    <string name="keuangan_kosong">Belum ada transaksi bulan ini.</string>
+    <string name="tren_pertumbuhan">Tren Pertumbuhan</string>
+    <string name="enam_bulan_terakhir">6 Bulan Terakhir</string>
+    <string name="pertumbuhan">Pertumbuhan</string>
+    <string name="pertumbuhan_format">%1$s%2$.1f%% vs bln lalu</string>
+    <string name="kategori_format">Kategori: %s</string>
+    <string name="label_pesanan">Pesanan</string>
+
+    <!-- Invoice -->
+    <string name="invoice">Invoice</string>
+    <string name="invoice_premium_judul">Fitur Premium</string>
+    <string name="invoice_premium_pesan">Generate invoice otomatis hanya tersedia untuk paket Premium (Rp 25.000).</string>
+    <string name="nomor_invoice">Nomor Invoice</string>
+    <string name="tanggal_invoice">Tanggal</string>
+    <string name="total_tagihan">Total Tagihan</string>
+
+    <!-- Pengaturan -->
+    <string name="pengaturan">Pengaturan</string>
+    <string name="profil_bisnis">Profil Bisnis</string>
+    <string name="nama_lengkap_pemilik">Nama Lengkap Pemilik</string>
+    <string name="nomor_telepon">Nomor Telepon</string>
+    <string name="konfigurasi_wa_meta">Konfigurasi WhatsApp Meta</string>
+    <string name="wa_meta_info">Hubungkan WhatsApp Anda untuk mengaktifkan fitur notifikasi pesanan otomatis dan integrasi chat dapur secara real-time.</string>
+    <string name="wa_langkah_1">1. Buka WhatsApp di ponsel Anda</string>
+    <string name="wa_langkah_2">2. Ketuk Menu atau Pengaturan &gt; Perangkat Tertaut</string>
+    <string name="wa_langkah_3">3. Scan QR Code di atas</string>
+    <string name="simpan_qr_buka_wa">Simpan QR &amp; Buka WhatsApp</string>
+    <string name="wa_qr_footer">Klik tombol di atas untuk menyimpan QR ke galeri dan membuka WhatsApp. Kemudian pilih ikon galeri di pemindai WhatsApp untuk menautkan perangkat.</string>
+    <string name="wa_qr_tersimpan">QR tersimpan di galeri. WhatsApp dibuka.</string>
+    <string name="wa_qr_gagal">Gagal menyimpan QR. WhatsApp dibuka.</string>
+    <string name="api_key">API Key (Access Token)</string>
+    <string name="phone_number_id">Phone Number ID</string>
+    <string name="hapus_akun">Hapus Akun</string>
+    <string name="hapus_akun_desc">Menghapus seluruh data bisnis dan histori pesanan.</string>
+    <string name="hapus_akun_konfirmasi">Yakin ingin menghapus akun? Seluruh data akan hilang permanen.</string>
+    <string name="simpan_perubahan">Simpan Perubahan</string>
+    <string name="profil_tersimpan">Perubahan tersimpan.</string>
+    <string name="logout">Keluar</string>
+    <string name="logout_konfirmasi">Apakah Anda yakin ingin keluar?</string>
+
+    <!-- Quota -->
+    <string name="kuota_habis_judul">Kuota Free Habis</string>
+    <string name="kuota_habis_pesan">Paket Free dibatasi 15 transaksi/bulan. Upgrade ke Premium untuk transaksi tanpa batas.</string>
 </resources>

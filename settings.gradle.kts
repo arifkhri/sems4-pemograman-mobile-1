@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "layout"
+rootProject.name = "CaterLink"
 include(":app")

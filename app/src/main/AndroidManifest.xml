@@ -2,7 +2,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
+        android:name=".CaterLinkApplication"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -10,24 +13,47 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Layout">
+        android:theme="@style/Theme.CaterLink"
+        tools:targetApi="31">
+
         <activity
-            android:name=".LoginActivity"
-            android:exported="true">
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.CaterLink.Splash">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
         <activity
-            android:name=".MainActivity"
-            android:exported="true" />
-        <activity
-            android:name=".RegisterActivity"
+            android:name=".ui.auth.LoginActivity"
             android:exported="false" />
         <activity
-            android:name=".ForgotPasswordActivity"
+            android:name=".ui.auth.RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.auth.ForgotPasswordActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.main.MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.pesanan.DetailPesananActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.dapur.DetailMenuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.dapur.FormMenuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.invoice.InvoiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.pengaturan.PengaturanActivity"
             android:exported="false" />
 
     </application>
